@@ -1,4 +1,4 @@
-Taken from Jeff Nyman's post - [A Tester Learns Rex and Racc, Part 2](http://webcache.googleusercontent.com/search?q=cache:http://testerstories.com/2012/06/a-tester-learns-rex-and-racc-part-2/&gws_rd=cr&ei=ojNMV6_bMcf5vASdiIYo)
+Taken from Jeff Nyman's post - [A Tester Learns Rex and Racc, Part 2](https://testerstories.com/2012/06/a-tester-learns-rex-and-racc-part-2/)
 
 # Making your lexer testable
 
