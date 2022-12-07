@@ -1,4 +1,4 @@
-This text has been taken from [Jeff Nyman's blog](http://webcache.googleusercontent.com/search?q=cache:http://testerstories.com/2012/06/a-tester-learns-rex-and-racc-part-1/&gws_rd=cr&ei=QiZMV7a5GIfSvASfzL-YBw) - which sadly appears to be defunct now.
+This text has been taken from [Jeff Nyman's blog](https://testerstories.com/2012/06/a-tester-learns-rex-and-racc-part-1/).
 
 # Introduction
 
